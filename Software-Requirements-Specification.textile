@@ -11,8 +11,9 @@
 			               Autonomous Flight For Drones
 				                
 
-		             Selin TANKAYA - 201311055, Yağmur ATICI- 201311005
-				         Asena Aslı ŞAHİN-201311054
+		               Selin TANKAYA - 201311055, 
+                               Yağmur ATICI- 201311005,
+				Asena Aslı ŞAHİN-201311054
 				                   12/12/17
 
 
