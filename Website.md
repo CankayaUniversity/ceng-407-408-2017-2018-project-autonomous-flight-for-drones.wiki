@@ -1,1 +1,1 @@
-(file:///C:/Users/ya%C4%9Fmur/Desktop/website/index.html#services)
+file:///C:/Users/ya%C4%9Fmur/Desktop/website/index.html#services
