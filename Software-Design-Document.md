@@ -1,0 +1,59 @@
+ ### ÇANKAYA UNIVERSITY  
+
+
+ # Software Design Document  
+
+## Autonomous Flight For Drones
+
+
+ Yağmur ATICI 201311005   Selin TANKAYA 201311055  
+
+               
+  31/12/2017     
+
+
+Table of Contents
+1. INTRODUCTION    
+1.1 Purpose  
+1.2 Scope   
+1.3 Glossary  
+1.4 Overview of Document  
+1.5 Motivation   
+
+# 1. INTRODUCTION
+
+### 1.1 Purpose  
+
+
+ The aim of this Software Design Document is providing the details of project titled as "Autonomous Flight For Drones".
+The purpose of this project is to autonomously fly the drone according to the coordinates entered by the user. During the flight, the drone will calculate the shortest route to the destination and will determine a new route to overcome the obstacle if there is any obstruction. Besides these, the user can specify some coordinates and  the drone does not enter the forbidden zones. The intention is, in fact, to ensure that the drone does not enter military territory or that it does not exceed the stated height when near the airport. Finally, when an emergency is encountered during the flight, the drone will notice the danger and return home. We will do all this in a simulation program.
+ The target audience are users of drones. Simulation will do that according to coordinates entered by user, drone will autonomous flight from the starting point to destination point and during this flight when the drone encounter the obstacle, it will aim to determine itself a new path and reach the destination point. 
+
+### 1.2  Scope  
+
+
+The main purpose of this project is to enable the drone to go in the automatically determined coordinates, not by a user.  The user specifies the starting and ending point, and determines the height, speed, and route until it reaches the destination from the drone's location. One of the purposes of doing autonomous drone is to avoid  the difficulties that arise from the inability of the user to control the drone after a certain place and to prevent accidents from happening. For example, if the drone meets an unexpected obstacle after a certain distance, the user will have difficulty controlling the drone or will not be able to show the desired reflex in time, but the autonomous drone will quickly overcome obstacles in a timely manner with its own decision-making mechanism when compared to the obstruction.  However, due to the bad weather conditions of the Drone, there may be some bad situations that can occur during the flight, for example in the foggy and windy weather it can be difficult to determine the direction by drone or  it can not to notice objects  and it can get into collision. But we will not deal with the weather-related difficulties in this project  and we will ensure that the drone reaches the destination point without hitting the obstacles and the drone will continue on its way without entering the area in some given coordinates (military zones, banned zones and airports, etc.).  We will do all of these situations in the simulation environment, not the actual drone.
+
+### 1.3 Glossary    
+
+    Term                                 Definition
+***
+
+    
+    Own Decision-Making Mechanism       Artificial Intelligence.    
+
+    SDD	                            Software  Design Document.
+
+	                         
+
+
+
+### 1.4 Overview of Document  
+
+
+
+### 1.5  MOTIVATION  
+
+
+In this section we will briefly explain what the system does. Drone may encounter many obstacles when moving from one point to another and drone must reach the target point without hitting the obstacles and we are automating this system. Our project goal is to make the drone autonomous flight. Drone will flight to the user-specified destination and drone will notice the obstacles with the camera system and the it will change its way to avoid hitting the obstacles.
+
