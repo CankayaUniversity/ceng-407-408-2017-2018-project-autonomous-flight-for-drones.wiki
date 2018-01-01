@@ -97,7 +97,7 @@ In this section we will briefly explain what the system does. Drone may encounte
 
 # 3. USE CASE REALIZATIONS
 
-
+![](https://github.com/CankayaUniversity/ceng-407-408-project-autonomous-flight-for-drones/blob/master/drone.png)
 
 Figure 1. Autonomous Flight For Drone Block Diagram    
 
