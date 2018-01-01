@@ -48,7 +48,10 @@ The main purpose of this project is to enable the drone to go in the automatical
 
 
 
-### 1.4 Overview of Document  
+### 1.4 Overview of Document   
+ 
+The remaining chapters and their contents are listed below.
+Section 2 is the Architectural Design which describes the project development phase.Also it contains class diagram of the system and architecture design of the simulation which describes actor, exception, basic sequence, priority, pre-condition and post condition. Additionally, this section includes activity diagram of scenario generator.[1]
 
 
 
@@ -56,4 +59,27 @@ The main purpose of this project is to enable the drone to go in the automatical
 
 
 In this section we will briefly explain what the system does. Drone may encounter many obstacles when moving from one point to another and drone must reach the target point without hitting the obstacles and we are automating this system. Our project goal is to make the drone autonomous flight. Drone will flight to the user-specified destination and drone will notice the obstacles with the camera system and the it will change its way to avoid hitting the obstacles.
+
+## 2.2 Architecture Design of Simulation   
+
+### 2.2.1 Profile Management  
+
+**Summary:** This system is used by drone's user.  The user will specify the starting and ending points.  The user should clicks the start button to run the system.  The system and the drone will be turn off when the user clicks on the exit button.  
+
+**Actor:** Drone , user.  
+
+**Precondition:**  User must run the program.  
+
+## Basic Sequence:
+
+1.  The user must specify the starting and destination point.
+2.  The user must click the start button to start the flight.
+3. The system will shut down when the user clicks the exit button.  
+
+**Exception:** It will give an error message if the battery charge is insufficient according to flight status.
+
+**Post Conditions:**  None
+
+**Priority:**  Medium
+
 
