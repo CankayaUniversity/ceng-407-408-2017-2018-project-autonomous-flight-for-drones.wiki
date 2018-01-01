@@ -23,7 +23,14 @@ Table of Contents
 2.1 Simulation Design Approach  
 2.1.1 Class Diagram  
 2.2 Architecture Design of Simulation  
-2.2.1 Profile Management    
+2.2.1 Profile Management  
+3. USE CASE REALIZATIONS.  
+ 3.1 Brief Description of Figure 1  
+3.1.1 User Design   
+3.1.2 Drone Design      
+4. REFERENCES
+
+    
 
 
 # 1. INTRODUCTION
@@ -86,6 +93,24 @@ In this section we will briefly explain what the system does. Drone may encounte
 
 **Post Conditions:**  None
 
-**Priority:**  Medium
+**Priority:**  Medium  
 
+# 3. USE CASE REALIZATIONS
+
+
+Figure 1. Autonomous Flight For Drone Block Diagram    
+
+**3. 1 Brief Description of Figure 1**  
+Components of the  Autonomous Flight For Drone Project are shown in the Figure 1. All designed systems of the simulation are displayed in the block diagram in the figure. There are two main components of the system which have their own sub-systems.    
+
+**3. 1. 1 User Design**  
+There are three sub-systems in this design that are Specify Coordinate, Start and Exit. The user enter the system the coordinates of the drone.  When the user click to start button, the drone will begin to flight and to turn off the system, user should click to exit button.  
+
+**3. 1. 2 Drone Design**  
+There are four sub-systems in this design that are set the speed, set the altitude , determine the way and return the home. The drone determines its own speed according to its position. Drone determines the height of it according to its speed and position. Drone determines the height of the itself according to its speed and position. Drone returns to home in case of emergency.  
+
+
+## 4. References
+[1] " Software Design Document"[Online] Available: http://cengproject.cankaya.edu.tr/wpcontent/uploads/sites/10/2017/10/SDD_Simulacrum.pdf  
+[2 ]" What is agile? What is scrum?" [Online] Available: https://www.cprime.com/resources/what-is-agile-what-is-scrum/[Accessed: 12- Dec- 2017].
 
