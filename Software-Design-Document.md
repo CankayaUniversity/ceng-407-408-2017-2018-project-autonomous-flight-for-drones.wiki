@@ -19,6 +19,12 @@ Table of Contents
 1.3 Glossary  
 1.4 Overview of Document  
 1.5 Motivation   
+2. ARCHITECTURE DESIGN  
+2.1 Simulation Design Approach  
+2.1.1 Class Diagram  
+2.2 Architecture Design of Simulation  
+2.2.1 Profile Management    
+
 
 # 1. INTRODUCTION
 
