@@ -74,11 +74,14 @@ Section 2 is the Architectural Design which describes the project development ph
 In this section we will briefly explain what the system does. Drone may encounter many obstacles when moving from one point to another and drone must reach the target point without hitting the obstacles and we are automating this system. Our project goal is to make the drone autonomous flight. Drone will flight to the user-specified destination and drone will notice the obstacles with the camera system and the it will change its way to avoid hitting the obstacles.  
 
 # 2. ARCHITECTURE DESIGN  
-
-## 2.2 Architecture Design of Simulation     
+   
+## 2.1 Simulation Design Approach  
   
 For developing the project, we have planned to use Scrum which is an agile software development methodology. On scrum projects, every member of the project team (which includes the scrum team and stakeholders) has the opportunity to know how the project is going at any given time. A Scrum process is distinguished from other agile processes by specific concepts and practices, divided into the three categories of Roles, Artifacts, and Time Boxes. Scrum is most often used to manage complex software and product development, using iterative and incremental practices. Scrum significantly increases productivity and reduces time to benefits relative to classic “waterfall” processes. Scrum processes enable organizations to adjust smoothly to rapidly-changing requirements, and produce a product that meets evolving business goals. [2] Taking these facts into consideration, Scrum is the most appropriate methodology for the project.
 
+
+## 2.2 Architecture Design of Simulation     
+  
 ### 2.2.1 Profile Management  
 
 **Summary:** This system is used by drone's user.  The user will specify the starting and ending points.  The user should clicks the start button to run the system.  The system and the drone will be turn off when the user clicks on the exit button.  
