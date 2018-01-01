@@ -1,4 +1,4 @@
- ### ÇANKAYA UNIVERSITY  
+### ÇANKAYA UNIVERSITY  
 
 
  # Software Design Document  
@@ -96,6 +96,7 @@ In this section we will briefly explain what the system does. Drone may encounte
 **Priority:**  Medium  
 
 # 3. USE CASE REALIZATIONS
+
 
 
 Figure 1. Autonomous Flight For Drone Block Diagram    
