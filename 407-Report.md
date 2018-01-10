@@ -29,49 +29,91 @@ Advisor: Doç. Dr. Reza ZARE HASSANPOUR
 
 
 # Table of Contents 
-###  Abstract 
-1. Introduction 
-1.1 Motivation 
-2. Literature Search 
-2.1 UAV’s Collision Avoidance Technology
-2.2  UAV’s GPS Tracking System for Its Navigation Technology
-2.3  The Optimization of UAV’s Battery Lifetime
-2.4  Self Features of UAV
-3. Software Requirements Specification 
-3.1 Introduction
-3.1.1 Purpose 
-3.1.2 Scope of Project
-3.1.3 Glossary
-3.1.4 REFERENCES
-3.1.5 Overview of the Document
-3.2. Overall Description
-3.2.1 Product Perspective
-3.2.2 Development Methodology
-3.2.3  User Characteristic  	
-3.2.3.1  Participant
-3.2.3.2  Participant can be all people.
-3.3 Requirements Specification
-3.3.1 External Interface Requirements
-3.3.1.1 User Interfaces
-3.3.1.2 Hardware Interfaces
-3.3.1.3 Software Interfaces	
-3.3.1.4 Communications Interfaces
-3.3.2 Functional Requirements
-3.3.2.1 Profile Management Use Case
-3.3.2.2 Settings Menu Use Case
-4. Software Design Description
-4.1 Introduction
-4.1.1 Purpose
-4.1.2 Scope
-4.1.3 Glossary	
-4.1.4 Overview of Document
-4.2 Architecture Design of Simulation
-4.2.1 Profile Management
-4.3 Use Case Realization 
-4.3. 1 Brief Description of Figure 1
-4.3. 1. 1 User Design
-4.3. 1. 2 Drone Design
-5.References
+**Abstract**
+
+**1. Introduction**
+
+**1.1 Motivation**
+
+**2. Literature Search**
+
+**2.1 UAV’s Collision Avoidance Technology**
+
+**2.2  UAV’s GPS Tracking System for Its Navigation Technology**
+
+**2.3  The Optimization of UAV’s Battery Lifetime**
+
+**2.4  Self Features of UAV**
+
+**3. Software Requirements Specification**
+
+**3.1 Introduction**
+
+**3.1.1 Purpose**
+
+**3.1.2 Scope of Project**
+
+**3.1.3 Glossary**
+
+**3.1.4 REFERENCES**
+
+**3.1.5 Overview of the Document**
+
+**3.2. Overall Description**
+
+**3.2.1 Product Perspective**
+
+**3.2.2 Development Methodology**
+
+**3.2.3  User Characteristic**
+
+**3.2.3.1  Participant**
+
+**3.2.3.2  Participant can be all people.**
+
+**3.3 Requirements Specification**
+
+**3.3.1 External Interface Requirements**
+
+**3.3.1.1 User Interfaces**
+
+**3.3.1.2 Hardware Interfaces**
+
+**3.3.1.3 Software Interfaces**
+
+**3.3.1.4 Communications Interfaces**
+
+**3.3.2 Functional Requirements**
+
+**3.3.2.1 Profile Management Use Case**
+
+**3.3.2.2 Settings Menu Use Case**
+
+**4. Software Design Description**
+
+**4.1 Introduction**
+
+**4.1.1 Purpose**
+
+**4.1.2 Scope**
+
+**4.1.3 Glossary**
+
+**4.1.4 Overview of Document**
+
+**4.2 Architecture Design of Simulation**
+
+**4.2.1 Profile Management**
+
+**4.3 Use Case Realization**
+
+**4.3. 1 Brief Description of Figure 1**
+
+**4.3. 1. 1 User Design**
+
+**4.3. 1. 2 Drone Design**
+
+**5.References**
 
 ### Abstract
 	An unmanned aerial vehicle (UAV), commonly known as a drone, is an aircraft without a human pilot aboard. UAVs are a component of an unmanned aircraft system (UAS); which include a UAV, a ground-based controller, and a system of communications between the two. The flight of UAVs may operate with various degrees of autonomy: either under remote control by a human operator or autonomously by onboard computers. The goal of this study is to create a autonomously flight for drone according to the coordinates entered by the user. During the flight, the drone will calculate the shortest route to the destination and will determine a new route to overcome the obstacle if there is any obstruction. Besides these, the user can specify some coordinates and the drone does not enter the forbidden zones. We will do all this in a simulation program. Ultimately, this system should create providing autonomous flight .
