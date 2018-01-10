@@ -148,8 +148,8 @@ The first problem is limited battery lifetime. Typical drones are electric vehic
 | Sense | A situational awareness capability. |
 | Avoid | A decision making capability. |
 |  Embedded system  |  An embedded system can be thought of as a computer hardware system having software embedded in it |
+|  Autonomous  |  Not subject to control from outside; independent |
 
-Autonomous not subject to control from outside; independent
 ### 3.1.4 REFERENCES
 
 1. " Multisensor based Fully Autonomous NonCooperative Collision Avoidance System for UAVs " (PDF). Retrieved 06 October 2008. Retrieved from http://www.fedoa-old.unina.it/1836/1/Fasano_Ingegneria_Aerospaziale_Navale_e_della_Qualita.pdf
