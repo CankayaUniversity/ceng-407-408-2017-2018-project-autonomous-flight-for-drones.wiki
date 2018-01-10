@@ -142,10 +142,13 @@ Unmanned aerial vehicles (UAVs), commonly known as drones, have actually been ar
 The first problem is limited battery lifetime. Typical drones are electric vehicles, running on-board batteries. Therefore, the performance of drones are severely forces by limited battery lifetime. Many drones are appropriate for short range trips, which significantly limits their feasibility. To optimize the battery performance of drones, an intelligent management system is required to follow up the real-time charging status and optimize operations accordingly. Second problem is available GPS / INS systems. It does not supply requests of drones because of a few reasons. First, GPS signals alone are extremely low and unusable in specific environments like deep canyons; second, GPS signals are susceptible to jamming and interference. The topic we are working on this project is UAV’s collision avoidance technology. In order to perform autonomous collision avoidance, as already anticipated an UAV has to be endowed with different capabilities: the capability to develop situational awareness and identify potential threats for flight safety (“sense”) and the capability to perform evasive maneuvers and then recover its nominal trajectory (“avoid”).In addition to this capabilities autonomous drones must have camera system or laser system. Because it must change its direction, speed or height to see objects around it. The autonomous collision avoidance module is dependent to the flight control system: in case of predicted collision, it has to ask for trajectory modification and then nominal mission recovery1. Obviously, although the sense and the avoid function are conceptually independent, they effect each other deeply. We will focus on collision in this project. We will use the camera system in this project. we develop appropriate logic and algorithms for real-time sensors and we will test it in a simulation program after that we will implement it in embedded systems to provide technology flight demonstration.
 
 ### 3.1.3 Glossary
-Term Definition
-Sense A situational awareness capability.
-Avoid A decision making capability.
-Embedded system An embedded system can be thought of as a computer hardware system having software embedded in it
+
+|  Term  | Definition |
+| ------------- | ------------- |
+| Sense | A situational awareness capability. |
+| Avoid | A decision making capability. |
+|  Embedded system  |  An embedded system can be thought of as a computer hardware system having software embedded in it |
+
 Autonomous not subject to control from outside; independent
 ### 3.1.4 REFERENCES
 
