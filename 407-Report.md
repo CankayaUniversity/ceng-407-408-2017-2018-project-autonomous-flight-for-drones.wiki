@@ -252,7 +252,7 @@ Priority: Medium
 
 ### 4.3	Use Case Realization 
 
-**Simulacrum Project**
+**Autonomous Flight For Drones**
 
  ![](https://github.com/CankayaUniversity/ceng-407-408-project-autonomous-flight-for-drones/blob/master/rs1.jpg)
 
