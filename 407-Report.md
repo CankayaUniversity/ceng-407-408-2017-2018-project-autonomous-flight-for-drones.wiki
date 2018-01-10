@@ -160,12 +160,12 @@ Autonomous system has artificial intelligence, it means that it can learn new th
 
 ### 3.2.2 Development Methodology
 For developing the project, we have planned to use Scrum which is an agile software development methodology. On scrum projects, every member of the project team (which includes the scrum team and stakeholders) has the opportunity to know how the project is going at any given time. A Scrum process is distinguished from other agile processes by specific concepts and practices, divided into the three categories of Roles, Artifacts, and Time Boxes. Scrum is most often used to manage complex software and product development, using iterative and incremental practices. Scrum significantly increases productivity and reduces time to benefits relative to classic “waterfall” processes. Scrum processes enable organizations to adjust smoothly to rapidly-changing requirements, and produce a product that meets evolving business goals.2
-### 3.2.3  User Characteristic  	
+# 3.2.3  User Characteristic  	
 ### 3.2.3.1  Participants
-### 3.2.3.2  Participant can be all people.
-### 3.3 Requirements Specification
+3.2.3.2  Participant can be all people.
+# 3.3 Requirements Specification
 ### 3.3.1 External Interface Requirements
-### 3.3.1.1 User Interfaces
+3.3.1.1 User Interfaces
 The user interface will be worked on Windows.
 ### 3.3.1.2 Hardware Interfaces
 Required for drone the body of a drone comprises of a fuselage, plane wings, tail rotor and canopy, multi-rotor frame and arms. Also, it requires power supply with corresponding platform, sensors, actuators.
