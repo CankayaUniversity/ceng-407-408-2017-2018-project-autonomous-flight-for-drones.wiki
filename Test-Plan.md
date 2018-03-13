@@ -1,16 +1,7 @@
 
-
-
-
-
-
-
-
-
-
-    ÇANKAYA UNIVERSITY 
-    FACULTY OF ENGINEERING
-    COMPUTER ENGINEERING DEPARTMENT
+ ## ÇANKAYA UNIVERSITY 
+ ## FACULTY OF ENGINEERING
+ ## COMPUTER ENGINEERING DEPARTMENT
 
 
 Test Plan, Test Design Specifications and Test Cases  
@@ -60,8 +51,8 @@ Table of Contents
 6.3     GUI.EXIT_BTN    
 
       
-1.Introduction    
-1.1Version Control
+### 1.Introduction    
+ **1.1Version Control**
   
 	
 | Version No       | Description of Changes           | Date  |
@@ -70,12 +61,12 @@ Table of Contents
 	
 		
 
-1.2 	Overview  
+**1.2 	Overview  **
 The use case of Autonomous Drone System users namely participant and system administrator which has been determined in SRS document will be tested.  
-1.3 	Scope  
+**1.3 	Scope  **
 This document contains the test plan of the use cases, test design specifications and the test cases correspond to test plan.
 
-1.4 	Terminology  
+**1.4 	Terminology  **
 
 | Acronym       | Definition          | 
 | ------------- |:-------------:| 
@@ -84,41 +75,41 @@ This document contains the test plan of the use cases, test design specification
   	
 
 
-2.	FEATURES TO BE TESTED
+### 2.	FEATURES TO BE TESTED
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.  
-2.1 	GRAPHICAL USER INTERFACE (GUI)
+**2.1 	GRAPHICAL USER INTERFACE (GUI)**
 In project, graphical user interface components are used. The GUI part is divided into three parts which are Set Coordinates, Start Flight and Exit . Every part of the GUI also includes smaller parts. GUI part includes testing of the functions of GUI components which are used in the project such as button, panel, text, etc  
 
 
 
-3.	ITEM PASS/FAIL CRITERIA  
+### 3.	ITEM PASS/FAIL CRITERIA  
 
-3.1 Exit Criteria 
+**3.1 Exit Criteria **
 •	100% of the test cases are executed 
 •	96% of the test cases passed 
 •	All High and Medium Priority test cases passed   
 
 
 
-4.	REFERENCES
+### 4.	REFERENCES
 
 	[1] P2018_SRS_V1.1, 13 March, 2018
 
 	[2] P2018_SDD_V1.1, 13 March, 2018
  
-5.	TEST DESIGN SPECIFICATIONS
-5.1 	Graphical User Interface (GUI)
+### 5.	TEST DESIGN SPECIFICATIONS
+**5.1 	Graphical User Interface (GUI)**
 
-5.1.1 Subfeatures to be tested
+**5.1.1 Subfeatures to be tested**
 
-5.1.1.1	Set Coordinates (GUI.SET_CRD_BTN)
+**5.1.1.1	Set Coordinates (GUI.SET_CRD_BTN)**
 User can select a simulation mode with selecting “Start Flight” button. After start-flight button selected, a panel is displayed which includes two different simulation mode texts.  
-5.1.1.2	Start Flight (GUI.STRT_FLY_BTN) 
+**5.1.1.2	Start Flight (GUI.STRT_FLY_BTN) **
 When the user select "Start Flight"  button the drone determine own location for the initial point, and then the user write destination point.  
-5.1.1.3	Exit (GUI.EXIT_BTN)
+**5.1.1.3	Exit (GUI.EXIT_BTN)**
 The user can leave this system with Exit button.  
 
-5.1.2 Test Cases
+**5.1.2 Test Cases**
 Here list all the related test cases for this feature  
 
 | TC ID       | Requirements          | Priority  | Scenario Description|
@@ -141,21 +132,21 @@ Here list all the related test cases for this feature
 
 
 
-5.2 Flight Mode (FM)
+**5.2 Flight Mode (FM)**
 
-5.2.1  Subfeatures to be tested
+**5.2.1  Subfeatures to be tested**
 
-5.2.1.1 Set Coordinates (FM.SC)
+**5.2.1.1 Set Coordinates (FM.SC)**
 User has to enter destination coordinate.
 
-5.2.1.2 Exit (FM.EXT)
+**5.2.1.2 Exit (FM.EXT)**
 The admin can change, remove, add and list added datasets.
 
 
 
 
-6.	Detailed Test Cases  
-6.1 GUI.SET_CRD_BTN 
+### 6.	Detailed Test Cases  
+**6.1 GUI.SET_CRD_BTN** 
 
 |               |               |
 | ------------- |:-------------:|
@@ -171,7 +162,7 @@ The admin can change, remove, add and list added datasets.
 	
     
 
-6.2 GUI.STRT_FLY_BTN
+**6.2 GUI.STRT_FLY_BTN**
 
 |       |           | 
 | ------------- |:-------------:|
@@ -186,7 +177,7 @@ The admin can change, remove, add and list added datasets.
 |
 
 
-6.3 GUI.EXIT_BTN   
+**6.3 GUI.EXIT_BTN **  
 
 
 |       |           | 
