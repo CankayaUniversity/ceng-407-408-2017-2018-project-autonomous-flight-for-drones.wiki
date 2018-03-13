@@ -175,7 +175,7 @@ The admin can change, remove, add and list added datasets.
 |Procedure|[A01] Select "Start Flight" button from panel.[V01]  Observe that the simulation begins.|
 
 
-_6.3 GUI.EXIT_BTN _  
+**6.3 GUI.STRT_FLY_BTN**
 
 
 |       |           | 
