@@ -52,7 +52,7 @@ Table of Contents
 
       
 ### 1.Introduction    
- **1.1Version Control**
+ _1.1Version Control_    
   
 	
 | Version No       | Description of Changes           | Date  |
@@ -61,12 +61,12 @@ Table of Contents
 	
 		
 
-**1.2 	Overview  **
+_1.2 	Overview_  
 The use case of Autonomous Drone System users namely participant and system administrator which has been determined in SRS document will be tested.  
-**1.3 	Scope  **
+_1.3 	Scope_   
 This document contains the test plan of the use cases, test design specifications and the test cases correspond to test plan.
 
-**1.4 	Terminology  **
+_1.4 	Terminology_    
 
 | Acronym       | Definition          | 
 | ------------- |:-------------:| 
@@ -77,14 +77,14 @@ This document contains the test plan of the use cases, test design specification
 
 ### 2.	FEATURES TO BE TESTED
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.  
-**2.1 	GRAPHICAL USER INTERFACE (GUI)**
+_2.1 	GRAPHICAL USER INTERFACE (GUI)_  
 In project, graphical user interface components are used. The GUI part is divided into three parts which are Set Coordinates, Start Flight and Exit . Every part of the GUI also includes smaller parts. GUI part includes testing of the functions of GUI components which are used in the project such as button, panel, text, etc  
 
 
 
 ### 3.	ITEM PASS/FAIL CRITERIA  
 
-**3.1 Exit Criteria **
+_3.1 Exit Criteria_   
 •	100% of the test cases are executed 
 •	96% of the test cases passed 
 •	All High and Medium Priority test cases passed   
@@ -98,18 +98,18 @@ In project, graphical user interface components are used. The GUI part is divide
 	[2] P2018_SDD_V1.1, 13 March, 2018
  
 ### 5.	TEST DESIGN SPECIFICATIONS
-**5.1 	Graphical User Interface (GUI)**
+_5.1 	Graphical User Interface (GUI)_  
 
-**5.1.1 Subfeatures to be tested**
+_5.1.1 Subfeatures to be tested_  
 
-**5.1.1.1	Set Coordinates (GUI.SET_CRD_BTN)**
+_5.1.1.1	Set Coordinates (GUI.SET_CRD_BTN)_  
 User can select a simulation mode with selecting “Start Flight” button. After start-flight button selected, a panel is displayed which includes two different simulation mode texts.  
-**5.1.1.2	Start Flight (GUI.STRT_FLY_BTN) **
+_5.1.1.2	Start Flight (GUI.STRT_FLY_BTN)_   
 When the user select "Start Flight"  button the drone determine own location for the initial point, and then the user write destination point.  
-**5.1.1.3	Exit (GUI.EXIT_BTN)**
+_5.1.1.3	Exit (GUI.EXIT_BTN)_  
 The user can leave this system with Exit button.  
 
-**5.1.2 Test Cases**
+_5.1.2 Test Cases_  
 Here list all the related test cases for this feature  
 
 | TC ID       | Requirements          | Priority  | Scenario Description|
@@ -132,21 +132,21 @@ Here list all the related test cases for this feature
 
 
 
-**5.2 Flight Mode (FM)**
+_5.2 Flight Mode (FM)_  
 
-**5.2.1  Subfeatures to be tested**
+_5.2.1  Subfeatures to be tested_  
 
-**5.2.1.1 Set Coordinates (FM.SC)**
+_5.2.1.1 Set Coordinates (FM.SC)_  
 User has to enter destination coordinate.
 
-**5.2.1.2 Exit (FM.EXT)**
+_5.2.1.2 Exit (FM.EXT)_  
 The admin can change, remove, add and list added datasets.
 
 
 
 
 ### 6.	Detailed Test Cases  
-**6.1 GUI.SET_CRD_BTN** 
+**6.1 GUI.SET_CRD_BT** 
 
 |               |               |
 | ------------- |:-------------:|
@@ -157,8 +157,7 @@ The admin can change, remove, add and list added datasets.
 |Estimated Time Needed|2 Minutes|
 |Dependency|The simulation is executed. |
 |Setup|The simulation should install on the computer. |
-|Procedure|[A01] Select "Set Coordinates" button from main menu.          [V01] The panel where the coordinate point is entered comes to the screen.  
-|
+|Procedure|[A01] Select "Set Coordinates" button from main menu.          [V01] The panel where the coordinate point is entered comes to the screen.  |
 	
     
 
@@ -173,11 +172,10 @@ The admin can change, remove, add and list added datasets.
 |Estimated Time Needed|1 Minutes|
 |Dependency|Selecting “Set Coordinates” button which occurs in main menu. |
 |Setup|The flight panel is prepared.  |
-|Procedure|[A01] Select "Start Flight" button from panel.[V01]  Observe that the simulation begins.
-|
+|Procedure|[A01] Select "Start Flight" button from panel.[V01]  Observe that the simulation begins.|
 
 
-**6.3 GUI.EXIT_BTN **  
+_6.3 GUI.EXIT_BTN _  
 
 
 |       |           | 
@@ -189,8 +187,7 @@ The admin can change, remove, add and list added datasets.
 |Estimated Time Needed|1 Minutes|
 |Dependency|Flight should be started. |
 |Setup|Exit button is scripted.   |
-|Procedure|[A01] Select "Set Coordinate" button from main menu. [A02] Enter a coordinate. [A03] Select "Start Flight" button from panel. [A04] Select “Exit” button. [V01] Verify that program is closed. 
-|
+|Procedure|[A01] Select "Set Coordinate" button from main menu. [A02] Enter a coordinate. [A03] Select "Start Flight" button from panel. [A04] Select “Exit” button. [V01] Verify that program is closed. |
 
 
 
